@@ -34,8 +34,8 @@ class QrController
         $ecc = $this->mapEcc($request->get('ecc', self::DEFAULT_ECC));
         $margin = (int) $request->get('margin', self::DEFAULT_MARGIN);
         $moduleStyle = $request->get('moduleStyle', 'square');
-        $fg = $request->get('fg', '000000');
-        $bg = $request->get('bg', 'FFFFFF');
+        $fg = '#' . ltrim($request->get('fg', '000000'), '#');
+        $bg = '#' . ltrim($request->get('bg', 'FFFFFF'), '#');
         $label = $request->get('label', '');
         $invert = filter_var($request->get('invert', 'false'), FILTER_VALIDATE_BOOLEAN);
 
