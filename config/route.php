@@ -16,5 +16,7 @@ use Webman\Route;
 
 Route::get('/', [\App\Controller\Index::class, '__invoke']);
 
+Route::any('/api/qr', [\App\Controller\QrController::class, '__invoke']);
+
 
 
