@@ -18,5 +18,7 @@ Route::get('/', [\App\Controller\Index::class, '__invoke']);
 
 Route::any('/api/qr', [\App\Controller\QrController::class, '__invoke']);
 
+Route::any('/openapi.yaml', [\App\Controller\OpenApiController::class, '__invoke']);
 
+Route::any('/docs', [\App\Controller\SwaggerUIController::class, '__invoke']);
 
